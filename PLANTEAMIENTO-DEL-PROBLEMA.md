@@ -1,0 +1,3 @@
+Problema o necesidad. 
+
+El mal manejo de los materiales que pueden ser reciclados en la Institución Educativa Felix de Bedout Moreno.  
