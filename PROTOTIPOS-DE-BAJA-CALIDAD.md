@@ -1,0 +1,7 @@
+![Blog](https://user-images.githubusercontent.com/110923462/187484406-ff5c167c-6ead-43a0-9776-20b5d3b05481.png)
+![chat](https://user-images.githubusercontent.com/110923462/187484413-20e61eed-9f81-475a-b5ae-fd3a63d19f61.png)
+![inicio de sesion](https://user-images.githubusercontent.com/110923462/187484425-1286c129-0da6-4176-a36e-533dd8e0f810.png)
+![pag principal](https://user-images.githubusercontent.com/110923462/187484440-281b1c09-18de-4dba-a690-526bb0be8a7a.png)
+![Puntos](https://user-images.githubusercontent.com/110923462/187484449-79bc435c-606f-4511-9b56-19e11fb74863.png)
+![registro](https://user-images.githubusercontent.com/110923462/187484457-1acfc9f5-548f-43a0-8df2-c33bc6cbc6a6.png)
+![Sobre nosotros](https://user-images.githubusercontent.com/110923462/187484461-76ccea10-0951-4ebd-9676-08544990dca3.png)
